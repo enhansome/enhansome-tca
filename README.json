@@ -19,7 +19,7 @@
             "open_issues": 30,
             "owner": "pointfreeco",
             "repo": "swift-composable-architecture",
-            "stars": 15045,
+            "stars": 15042,
             "topics": [
               "architecture",
               "composition",
@@ -291,7 +291,7 @@
             "open_issues": 2,
             "owner": "Bartozo",
             "repo": "Life-Progress-iOS",
-            "stars": 312,
+            "stars": 311,
             "topics": [
               "cloudkit",
               "coredata",
@@ -376,7 +376,7 @@
             "open_issues": 1,
             "owner": "Thomvis",
             "repo": "Construct",
-            "stars": 125,
+            "stars": 126,
             "topics": []
           },
           "first_seen": "2026-08-28T23:32:35.593Z"
@@ -686,7 +686,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:40:26.552Z",
+    "last_updated": "2026-11-28T21:43:04.992Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for The Composable Architecture",
