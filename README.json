@@ -19,7 +19,7 @@
             "open_issues": 30,
             "owner": "pointfreeco",
             "repo": "swift-composable-architecture",
-            "stars": 15042,
+            "stars": 15046,
             "topics": [
               "architecture",
               "composition",
@@ -686,7 +686,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:43:04.992Z",
+    "last_updated": "2026-11-29T21:43:51.482Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for The Composable Architecture",
