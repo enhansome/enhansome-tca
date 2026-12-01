@@ -49,9 +49,9 @@ A curated awesome list for [The Composable Architecture](https://github.com/poin
 
 * [isowords - Open source game built in SwiftUI and the Composable Architecture.](https://github.com/pointfreeco/isowords) ⭐ 3,009 | 🐛 9 | 🌐 Swift | 📅 2026-11-05
 * [markoff - A lightweight Markdown (CommonMark) previewer for macOS.](https://github.com/kaishin/markoff) ⭐ 799 | 🐛 24 | 🌐 Swift | 📅 2020-10-13
-* [Life Progress](https://github.com/Bartozo/Life-Progress-iOS) ⭐ 311 | 🐛 2 | 🌐 Swift | 📅 2024-12-01
+* [Life Progress](https://github.com/Bartozo/Life-Progress-iOS) ⭐ 312 | 🐛 2 | 🌐 Swift | 📅 2024-12-01
 * [Milestones](https://github.com/jpsim/Milestones) ⭐ 204 | 🐛 3 | 🌐 Swift | 📅 2026-02-12
-* [TCAminesweeper - Minesweeper game in Swift UI using the Composable Architecture](https://github.com/RogyMD/TCAminesweeper) ⭐ 139 | 🐛 0 | 🌐 Swift | 📅 2024-12-09
+* [TCAminesweeper - Minesweeper game in Swift UI using the Composable Architecture](https://github.com/RogyMD/TCAminesweeper) ⭐ 142 | 🐛 0 | 🌐 Swift | 📅 2024-12-09
 * [Construct](https://github.com/Thomvis/Construct) ⭐ 126 | 🐛 1 | 🌐 Swift | 📅 2026-06-16
 * [PokemonCards - SwiftUI + Composable Architecture](https://github.com/coletiv/coletiv-ios-swiftui-tca-example) ⚠️ Archived
 * [logistics-ios](https://github.com/hypertrack/logistics-ios) ⭐ 63 | 🐛 0 | 🌐 Swift | 📅 2025-05-12
@@ -82,4 +82,4 @@ A curated awesome list for [The Composable Architecture](https://github.com/poin
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

@@ -291,7 +291,7 @@
             "open_issues": 2,
             "owner": "Bartozo",
             "repo": "Life-Progress-iOS",
-            "stars": 311,
+            "stars": 312,
             "topics": [
               "cloudkit",
               "coredata",
@@ -349,7 +349,7 @@
             "open_issues": 0,
             "owner": "RogyMD",
             "repo": "TCAminesweeper",
-            "stars": 139,
+            "stars": 142,
             "topics": [
               "composable-architecture",
               "game",
@@ -686,7 +686,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:43:51.482Z",
+    "last_updated": "2026-12-01T04:40:17.001Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for The Composable Architecture",
